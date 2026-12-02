@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diffelec"
+version = "0.1.0"
+description = "Differentiable Electrochemistry, Physics-Informed Surrogates, and Active Learning for Corrosion (COMSOL) and Battery (PyBaMM) Multiphysics"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "MIT" }
+authors = [
+  { name = "Zhengli Wu", email = "xingrenwzl@outlook.com" }
+]
+keywords = ["ai4science", "pytorch", "electrochemistry", "corrosion", "battery", "eis", "pinn", "comsol"]
+
+[project.urls]
+Homepage = "https://github.com/xingrenwzl/DiffElectroChem"
+Repository = "https://github.com/xingrenwzl/DiffElectroChem"
+Issues = "https://github.com/xingrenwzl/DiffElectroChem/issues"
+dependencies = [
+  "torch>=2.2.0",
+  "numpy>=1.26.0",
+  "scipy>=1.12.0",
+  "matplotlib>=3.8.0",
+  "pyyaml>=6.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+battery = [
+  "pybamm>=24.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diffelec"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
