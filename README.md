@@ -107,6 +107,10 @@ uv run python benchmarks/bench_05_pybamm_dfn_ood.py --n-train 28 --n-ood 24 --n-
 
 For GPU sweeps on Google Colab Ultra, open [`notebooks/01_colab_ultra_benchmark.ipynb`](notebooks/01_colab_ultra_benchmark.ipynb).
 
+## Citation
+
+If you use this software in research, cite the version described in [`CITATION.cff`](CITATION.cff). The file can be imported by GitHub and citation managers.
+
 ---
 
 ## Scientific References
