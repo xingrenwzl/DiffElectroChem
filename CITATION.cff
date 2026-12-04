@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "DiffElectroChem: Differentiable Electrochemistry, Physics-Informed Surrogates, and Active Learning"
+authors:
+  - family-names: Wu
+    given-names: Zhengli
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/xingrenwzl/DiffElectroChem"
+keywords:
+  - electrochemistry
+  - corrosion
+  - battery
+  - scientific machine learning
+  - active learning
+abstract: >-
+  A PyTorch research framework for differentiable electrochemical inversion,
+  physics-informed surrogates, and uncertainty-guided active learning across
+  corrosion and lithium-ion battery modeling workflows.
